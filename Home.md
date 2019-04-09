@@ -1,6 +1,6 @@
 # Developer Console
 
-The following steps describe how *any* could get their hands on the developer console / perspective on an OpenShift 4 cluster.
+The following steps describe how *anyone* could get their hands on the developer console / perspective on an OpenShift 4 cluster.
 
 ## (Re)Installing OpenShift Console on an OpenShift 4 cluster
 
