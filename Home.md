@@ -10,7 +10,7 @@ The following steps describe how *anyone* could get their hands on the developer
 OpenShift Console is managed by a CVO operator named `console-operator`.
 
 
-Clone the repo locally https://github.com/sbose78/install-devconsole/blob/master/README.md
+Clone the repo locally https://github.com/sbose78/install-devconsole
 and run
 
 ```
@@ -75,4 +75,10 @@ oc get pods -n openshift-console
 ## Installing the dev console operator on OpenShift 4
 ```
 oc apply -f http://operatorhubio-operator-hub.devtools-dev.ext.devshift.net/installopenshift4/devconsole.v0.1.0.yaml
+```
+
+Note: Till https://github.com/talamer/console/pull/31 is merged, you need an extra step to enable the developer console.
+
+```
+oc apply -f oldgitsource.yaml
 ```
