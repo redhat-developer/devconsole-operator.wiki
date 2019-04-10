@@ -84,3 +84,5 @@ oc apply -f oldgitsource.yaml
 ```
 
 The above steps are being validated and refined as part of https://jira.coreos.com/browse/ODC-347 . Please provide your feedback!
+
+![](https://github.com/sbose78/install-devconsole/blob/master/Screen%20Shot%202019-04-10%20at%201.33.29%20PM.png)
