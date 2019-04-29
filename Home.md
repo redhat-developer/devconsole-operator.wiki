@@ -77,12 +77,6 @@ oc get pods -n openshift-console
 oc apply -f http://operatorhubio-operator-hub.devtools-dev.ext.devshift.net/installopenshift4/devconsole.v0.1.0.yaml
 ```
 
-Note: Until https://github.com/talamer/console/pull/31 is merged, you need an extra step to enable the developer console.
-
-```
-oc apply -f oldgitsource.yaml
-```
-
 The above steps are being validated and refined as part of https://jira.coreos.com/browse/ODC-347 . Please provide your feedback!
 
 ![](https://github.com/sbose78/install-devconsole/blob/master/Screen%20Shot%202019-04-10%20at%201.33.29%20PM.png)
